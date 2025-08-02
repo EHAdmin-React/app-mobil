@@ -1,0 +1,5 @@
+npx expo start
+
+npx expo install expo-linear-gradient
+npx expo install react-native-animatable
+npx expo install expo-linear-gradient
