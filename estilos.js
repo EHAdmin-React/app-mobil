@@ -6,19 +6,32 @@ export default StyleSheet.create({
     flexDirection: 'column'
   },
   card: {
-    backgroundColor: '#f1dc7dff',
+    // Color de las cartas
+    backgroundColor: '#4d0b2c6c',
+    // backgroundColor: '#4d0b2c6c',
     marginBottom: 10,
     padding: 15,
-    borderRadius: 10
+    // Efecti redindo en las esquinas
+    borderRadius: 20
   },
+  // Estilo del nombre de la lista en la tabla
   nombre: {
-    fontSize: 18,
+    fontSize: 20,
+    color: '#f6f7f8ff',
     fontWeight: 'bold'
   },
+
+// Mostrar estado texto
   estado: {
     fontSize: 14,
-    color: '#3d8fc6ff'
+    color: '#c1d6e2ff'
   },
+
+  // poner el estado segun el color
+  estiloEstado: {
+    // backgroundColor: 'grey'
+    },
+  // 
   loader: {
     flex: 1,
     justifyContent: 'center'

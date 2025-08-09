@@ -1,5 +1,11 @@
 npx expo start
 
+npm install expo
 npx expo install expo-linear-gradient
 npx expo install react-native-animatable
 npx expo install expo-linear-gradient
+
+*Para navegar entre pantallas/views
+npm install @react-navigation/native
+npm install react-native-screens react-native-safe-area-context react-native-gesture-handler react-native-reanimated react-native-get-random-values
+npm install @react-navigation/native-stack
