@@ -31,7 +31,7 @@ export default StyleSheet.create({
   estiloEstado: {
     // backgroundColor: 'grey'
     },
-  // 
+  //
   loader: {
     flex: 1,
     justifyContent: 'center'
@@ -39,21 +39,40 @@ export default StyleSheet.create({
 
 //   titulo tabla
 tituloTabla:{
-    marginLeft: '23%',
-    fontSize: 24, 
+    textAlign: 'center',
+    // marginLeft: '0%',
+    fontSize: 24,
     fontWeight: 'bold',
     color: 'white'
-},
+  },
 
-tabla:{
+  tabla:{
     padding: 15
-},
+  },
 
-// Logo
-imgLogo:{
+  // Logo
+  imgLogo:{
     alignSelf: 'center',
     resizeMode: 'contain',
     width: '45%',
     height: '10%'
+  },
+
+  btnBack:{
+    // Color de las cartas
+    backgroundColor: '#4d0b2c6c',
+    // backgroundColor: '#4d0b2c6c',
+    margin: 10,
+    padding: 20,
+    // Efecti redindo en las esquinas
+    borderRadius: 20
+  }
+
+  ,
+
+  btnText:{
+    textAlign: 'center',
+    fontSize: 14,
+    color: '#ffffffff'
 }
 });
